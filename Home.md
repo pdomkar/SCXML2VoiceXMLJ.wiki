@@ -4,14 +4,14 @@ Projekt do předmětu PB138: Aplikace pro převod konečného automatu popsanéh
 Vývojáři projektu:
 
 **Petr Domkař**
-* TO DO
+* doplnit role
 
 **Tomáš Válka**
-* TO DO
+* doplnit role
 
 **Václav Hála**
-* TO DO
+* doplnit role
 
 **Petr Mejzlík**
-* TO DO
+* doplnit role
 
