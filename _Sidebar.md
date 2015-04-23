@@ -1,3 +1,3 @@
-<https://github.com/pdomkar/SCXML2VoiceXMLJ/wiki>
+<[Hlavní stránka](https://github.com/pdomkar/SCXML2VoiceXMLJ/wiki)>
 
-<https://github.com/pdomkar/SCXML2VoiceXMLJ/wiki>
+<[Jiná stránka]https://github.com/pdomkar/SCXML2VoiceXMLJ/wiki>
