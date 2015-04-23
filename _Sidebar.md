@@ -1,3 +1,3 @@
-[Hlavní stránka](https://github.com/pdomkar/SCXML2VoiceXMLJ/wiki)
+[Home](https://github.com/pdomkar/SCXML2VoiceXMLJ/wiki)
 
 [Jiná stránka](https://github.com/pdomkar/SCXML2VoiceXMLJ/wiki)
