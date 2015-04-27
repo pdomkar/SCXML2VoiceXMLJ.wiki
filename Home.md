@@ -5,7 +5,7 @@ Vývojáři projektu:
 
 **Petr Domkař**
 * Vedoucí, organizace
-* Testy, Příprava vstupních, testovacích dat
+* Testy, Příprava vstupních a testovacích dat
 
 **Tomáš Válka**
 * organizace
