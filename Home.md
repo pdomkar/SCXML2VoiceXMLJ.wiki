@@ -16,4 +16,3 @@ Vývojáři projektu:
 
 **Petr Mejzlík**
 * Komponenta pro vytvoření gramatik (SRGS) ke komponentě s VoiceXML
-* CMD ( ošetření vstupu uživatele a korektnost vstupních souborů), Propojení komponent, Tvorba voicexml, gramatika
