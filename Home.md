@@ -5,7 +5,7 @@ Vývojáři projektu:
 
 **Petr Domkař**
 * Vedoucí, organizace
-* Testy
+* Testy, Příprava vstupních, testovacích dat
 
 **Tomáš Válka**
 * organizace
@@ -16,6 +16,4 @@ Vývojáři projektu:
 
 **Petr Mejzlík**
 * Komponenta pro vytvoření gramatik (SRGS) ke komponentě s VoiceXML
-
-
-CMD ( ošetření vstupu uživatele a korektnost vstupních souborů), Propojení komponent, Tvorba voicexml, gramatika
+* CMD ( ošetření vstupu uživatele a korektnost vstupních souborů), Propojení komponent, Tvorba voicexml, gramatika
