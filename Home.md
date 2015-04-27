@@ -4,14 +4,18 @@ Projekt do předmětu PB138: Aplikace pro převod konečného automatu popsanéh
 Vývojáři projektu:
 
 **Petr Domkař**
-* doplnit role
+* Vedoucí, organizace
+* Testy
 
 **Tomáš Válka**
-* doplnit role
+* organizace
+* CMD ( ošetření vstupu uživatele a korektnost vstupních souborů), Propojení jednotlivých komponent
 
 **Václav Hála**
-* doplnit role
+* Komponenta pro vytvoření souboru VoiceXML (s referencemi na gramatiky SRGS)
 
 **Petr Mejzlík**
-* doplnit role
+* Komponenta pro vytvoření gramatik (SRGS) ke komponentě s VoiceXML
 
+
+CMD ( ošetření vstupu uživatele a korektnost vstupních souborů), Propojení komponent, Tvorba voicexml, gramatika
