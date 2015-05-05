@@ -2,7 +2,7 @@
 
 This component is the main entrance point to the program. It behaves as unix-like utility - input files are entered as command line options. Help page (option -h,--help) is implemented.
 
-*** Functionality
+*** Functionality ***
 
 This component loads the input file, validates it against SCXML XMLSchema and then passes it to the VoiceXML and SRGS component.
 
