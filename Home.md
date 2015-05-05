@@ -9,7 +9,7 @@ Vývojáři projektu:
 
 **Tomáš Válka**
 * organizace
-* CMD ( ošetření vstupu uživatele a korektnost vstupních souborů), Propojení jednotlivých komponent
+* [CMD](https://github.com/pdomkar/SCXML2VoiceXMLJ/wiki/Command-line-component) ( ošetření vstupu uživatele a korektnost vstupních souborů), Propojení jednotlivých komponent
 
 **Václav Hála**
 * Komponenta pro vytvoření souboru VoiceXML (s referencemi na gramatiky SRGS)
