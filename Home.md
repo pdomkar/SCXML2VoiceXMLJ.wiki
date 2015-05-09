@@ -16,4 +16,4 @@ Vývojáři projektu:
 * Komponenta pro vytvoření souboru VoiceXML (s referencemi na gramatiky SRGS)
 
 **Petr Mejzlík**
-* Komponenta pro vytvoření gramatik (SRGS) ke komponentě s VoiceXML
+* Komponenta pro vyseparátování gramatik z SCXML a výstupu jednotlivých gramatik jako Mapa
