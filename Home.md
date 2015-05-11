@@ -13,7 +13,7 @@ Vývojáři projektu:
 * Propojení jednotlivých komponent
 
 **Václav Hála**
-* Komponenta pro vytvoření souboru VoiceXML (s referencemi na gramatiky SRGS)
+* [Komponenta](https://github.com/pdomkar/SCXML2VoiceXMLJ/wiki/VoiceXML-component) pro vytvoření souboru VoiceXML (s referencemi na gramatiky SRGS)
 
 **Petr Mejzlík**
 * Komponenta pro vyseparátování gramatik z SCXML a výstupu jednotlivých gramatik jako Mapa
