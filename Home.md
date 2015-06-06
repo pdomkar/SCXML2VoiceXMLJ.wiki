@@ -1,6 +1,11 @@
 ## WIKI SCXML2VoiceXMLJ
 Projekt do předmětu PB138: Aplikace pro převod konečného automatu popsaného pomoci SCXML na dialogovou strategii popsanou pomoci VoiceXML (SCXML2VoiceXMLJ)
 
+#### Použití
+Spustitelná třída je cz.muni.fi.pb138.scxml2voicexmlj.SCXML2VoiceXMLJ. Aplikace byla zamýšlena podobně jako unixová konzolová utilita. Typický příklad použití:
+
+java SCXML2VoiceXMLJ -i vstupniSCXML.scxml -s vystupniSRGS.grxml -v vystupniVoiceXML.vxml
+
 Vývojáři projektu:
 
 **Petr Domkař**
@@ -10,7 +15,8 @@ Vývojáři projektu:
 **Tomáš Válka**
 * organizace
 * [CMD](https://github.com/pdomkar/SCXML2VoiceXMLJ/wiki/Command-line-component) ( ošetření vstupu uživatele a korektnost vstupních souborů)
-* Propojení jednotlivých komponent
+* Propojení jednotlivých komponent, jejich formát výstupních dat
+* Konzultace vstupních a výstupních souborů a způsobu převodu mezi XML formáty
 
 **Václav Hála**
 * [Komponenta](https://github.com/pdomkar/SCXML2VoiceXMLJ/wiki/VoiceXML-component) pro vytvoření souboru VoiceXML (s referencemi na gramatiky SRGS)
