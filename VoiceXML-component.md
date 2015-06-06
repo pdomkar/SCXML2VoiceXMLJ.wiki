@@ -2,8 +2,10 @@
 
 # Technologies used:
 1. jdom2 (preferred over w3c for convenient api for navigating the tree, namespaces handling)
-    basic manipulation with the DOM tree, due to simplicity of the data .getChild() and .getChildren() on Element are preferred to XPath
-    XSL transformations for common non-dynamic transformations (e.g. nomatch and noinput elements)
+    
+basic manipulation with the DOM tree, due to simplicity of the data .getChild() and .getChildren() on Element are preferred to XPath
+    
+XSL transformations for common non-dynamic transformations (e.g. nomatch and noinput elements)
 
 1. hamcrest xml-matchers 
 - assertions on XML in unit tests
