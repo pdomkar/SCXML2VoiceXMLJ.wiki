@@ -1,11 +1,11 @@
 ## VoiceXML Component
 
 # Technologies used:
-* jdom2 (preferred over w3c for convenient api for navigating the tree, namespaces handling)
+1 jdom2 (preferred over w3c for convenient api for navigating the tree, namespaces handling)
 - basic manipulation with the DOM tree, due to simplicity of the data .getChild() and .getChildren() on Element are preferred to XPath
 - XSL transformations for common non-dynamic transformations (e.g. nomatch and noinput elements)
 
-* hamcrest xml-matchers 
+1 hamcrest xml-matchers 
 - assertions on XML in unit tests
 
 # Operation
