@@ -6,7 +6,7 @@ Spustitelná třída je cz.muni.fi.pb138.scxml2voicexmlj.SCXML2VoiceXMLJ. Aplika
 
 java SCXML2VoiceXMLJ -i vstupniSCXML.scxml -s vystupniSRGS.grxml -v vystupniVoiceXML.vxml
 
-Vývojáři projektu:
+#### Vývojáři projektu:
 
 **Petr Domkař**
 * Vedoucí, organizace
