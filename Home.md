@@ -14,7 +14,7 @@ java SCXML2VoiceXMLJ -i vstupniSCXML.scxml -s vystupniSRGS.grxml -v vystupniVoic
 
 **Tomáš Válka**
 * organizace
-* [CMD](https://github.com/pdomkar/SCXML2VoiceXMLJ/wiki/Command-line-component) ( ošetření vstupu uživatele a korektnost vstupních souborů)
+* [CMD](https://github.com/pdomkar/SCXML2VoiceXMLJ/wiki/Command-line-component) (ošetření vstupu uživatele a korektnost vstupních souborů)
 * Propojení jednotlivých komponent, jejich formát výstupních dat
 * Konzultace vstupních a výstupních souborů a způsobu převodu mezi XML formáty
 
