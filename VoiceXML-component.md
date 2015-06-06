@@ -1,7 +1,8 @@
 # VoiceXML Component
 
 ## Technologies used:
-### jdom2 (preferred over standard `javax.xml` implementation for convenient tree navigation api, namespaces handling and easier dynamic creation of `Elements`)
+### jdom2 
+ *preferred over standard `javax.xml` implementation for convenient tree navigation api, namespaces handling and easier dynamic creation of `Elements
 * basic DOM tree navigation, due to simplicity of the data .getChild() and .getChildren() on Element are preferred to XPath  
 * XSL transformations for common non-dynamic transformations (e.g. nomatch and noinput elements)
 * dynamic creation and addition of elements 
