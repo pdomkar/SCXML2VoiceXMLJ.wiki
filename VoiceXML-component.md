@@ -13,4 +13,4 @@ assertions on XML in unit tests
 
 # Operation
 * Empty voicexml file is created from a template, reference to grxml is added to its form element
-* All states of the scxml are collected and transformed to fields, while performing this transformation context of what states have already been transformed (and thus 'visited' while interpreting the voicexml top down) is saved. This context is used to add navigation information to fields using the <clear> element
+* All `<state>` and `<final>` elements of the scxml are collected and transformed to `<field>` and `<initial>` elements. While performing this transformation, context of what states have already been transformed (and thus 'visited' while interpreting the voicexml top down) is saved. This context is used to add navigation information to `<field>`s using the `<clear>` element
