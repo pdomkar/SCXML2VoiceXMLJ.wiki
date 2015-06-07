@@ -13,12 +13,14 @@ java SCXML2VoiceXMLJ -i vstupniSCXML.scxml -s vystupniSRGS.grxml -v vystupniVoic
 * Testy, Příprava vstupních a testovacích dat
 
 **Tomáš Válka**
+[Závěrečná zpráva](http://wallecnik.github.io/SCXML2VoiceXMLJ/valka.html)
 * organizace
 * [CMD](https://github.com/pdomkar/SCXML2VoiceXMLJ/wiki/Command-line-component) (ošetření vstupu uživatele a korektnost vstupních souborů)
 * Propojení jednotlivých komponent, jejich formát výstupních dat
 * Konzultace vstupních a výstupních souborů a způsobu převodu mezi XML formáty
 
 **Václav Hála**
+[Závěrečná zpráva](http://wallecnik.github.io/SCXML2VoiceXMLJ/hala.html)
 * [Komponenta](https://github.com/pdomkar/SCXML2VoiceXMLJ/wiki/VoiceXML-component) pro vytvoření souboru VoiceXML (s referencemi na gramatiky SRGS)
 
 **Petr Mejzlík**
